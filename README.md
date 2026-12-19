@@ -4,9 +4,19 @@ An AI-assisted Streamlit application that reads supplier RFP proposals (PDF), sc
 configurable criteria stored in SQLite, benchmarks suppliers against their peers, and produces an
 explainable, deterministic leaderboard.
 
-**Live app:** https://rfp-evaluator-sanjay.streamlit.app
+IITM Pravartak, Agentic AI (Batch-03), Module 4 mini project.
 
-**Demo video (3 min, real Gemini run):** [docs/demo.mp4](docs/demo.mp4)
+| | |
+|---|---|
+| **Live app** | https://rfp-evaluator-sanjay.streamlit.app |
+| **Source code** | https://github.com/SanjayVk731/rfp_evaluator |
+| **Demo video** | [docs/demo.mp4](docs/demo.mp4) (3 min, captioned, real Gemini run: one successful run plus three error cases) |
+| **Sample exported JSON** | [sample_output/sample_run.json](sample_output/sample_run.json) |
+
+![Demo: criteria, supplier input, a live evaluation, leaderboard, scorecards and run details](docs/demo.gif)
+
+*The GIF is the demo video at 6x speed. If the live app shows "This app has gone to sleep", click the wake-up button
+and wait about 30 seconds. Choose **Offline heuristic** in the sidebar to try the workflow without an API key.*
 
 | Layer | Technology |
 |---|---|
